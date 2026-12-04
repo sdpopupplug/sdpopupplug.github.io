@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black-owned pop-ups in San Diego this weekend | SD Pop-Up Plug</title>
+<meta name="description" content="Your free weekly plug for Black-owned pop-ups, markets and vendor nights in San Diego. New list every Thursday. List your event free.">
+<meta name="theme-color" content="#16062b">
+<!-- Open Graph / social preview. NOTE: these meta tags and og-image.png carry the brand name as plain text,
+     so if you change BRAND below, also update og:title/og:site_name here and re-make og-image.png. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sdpopupplug.github.io/">
+<link rel="canonical" href="https://sdpopupplug.github.io/">
+<meta property="og:site_name" content="SD Pop-Up Plug">
+<meta property="og:title" content="Black-owned pop-ups in San Diego this weekend | SD Pop-Up Plug">
+<meta property="og:description" content="Pull up. Shop Black. Free weekly list of Black-owned pop-ups and markets in San Diego.">
+<meta property="og:image" content="https://sdpopupplug.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sdpopupplug.github.io/og-image.png">
+<style>
+:root{--ink:#16062b;--ink2:#240b45;--cream:#fff7e8;--pink:#ff3d81;--yellow:#ffc62b;--teal:#00d1b2;--orange:#ff7a1a;--violet:#7c4dff;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--ink);color:var(--cream);line-height:1.45;font-size:17px}
+a{color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:100%;max-width:720px;margin:0 auto;padding:0 18px}
+.kente{height:10px;background:repeating-linear-gradient(90deg,var(--pink) 0 36px,var(--yellow) 36px 72px,var(--teal) 72px 108px,var(--orange) 108px 144px,var(--violet) 144px 180px)}
+.preview-bar{background:var(--yellow);color:#2b1700;text-align:center;font-weight:800;font-size:13px;letter-spacing:.04em;padding:8px 12px;text-transform:uppercase}
+/* top nav */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.logo{min-height:44px;font-weight:900;font-size:19px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:9px}
+.logo i{width:30px;height:30px;border-radius:50%;background:conic-gradient(var(--pink),var(--yellow),var(--teal),var(--violet),var(--pink));display:inline-block}
+.pill{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;border:2px solid var(--cream);font-weight:800;font-size:14px;text-decoration:none}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 8%,rgba(255,61,129,.55),transparent 42%),radial-gradient(circle at 5% 70%,rgba(0,209,178,.38),transparent 45%),linear-gradient(160deg,var(--ink2),var(--ink) 70%)}
+.hero .s1,.hero .s2,.hero .s3{position:absolute;pointer-events:none}
+.hero .s1{width:110px;height:110px;border-radius:50%;background:var(--yellow);right:-34px;top:70px;opacity:.95}
+.hero .s2{width:110px;height:110px;background:var(--orange);left:-40px;bottom:-56px;transform:rotate(18deg);border-radius:26px}
+.hero .s3{width:0;height:0;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:58px solid var(--teal);right:30px;bottom:26px;transform:rotate(14deg);opacity:.9}
+.hero-in{position:relative;padding:6px 18px 30px}
+@media (max-width:699px){.cta-row .btn-line{display:none}.sec-sub{display:none}.sec-title{font-size:24px}}
+.eyebrow{display:inline-block;background:var(--pink);color:#fff;font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin:8px 0 12px}
+h1{font-size:clamp(46px,15vw,92px);line-height:.9;font-weight:900;letter-spacing:-.045em;text-transform:uppercase;max-width:9.5em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--yellow),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag-line{font-size:18px;max-width:23em;margin:12px 0 16px;font-weight:600;color:#ffe9c9}
+.cta-row{display:flex;flex-direction:column;gap:10px;max-width:420px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border-radius:99px;font-weight:900;font-size:18px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;text-align:center}
+.btn-hot{background:var(--yellow);color:#2b1700;box-shadow:0 5px 0 #b98400}
+.btn-line{border:3px solid var(--cream);color:var(--cream)}
+.btn:active{transform:translateY(2px)}
+.btn:focus-visible,.pill:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:4px solid var(--teal);outline-offset:3px}
+.count{margin-top:16px;max-width:20em;font-weight:700;color:#d8c8f5;font-size:15px}
+/* filter chips */
+.chips-bar{position:sticky;top:0;z-index:15;background:rgba(22,6,43,.96);backdrop-filter:blur(8px);margin:0 -18px;padding:10px 18px;border-bottom:2px solid rgba(255,247,232,.12)}
+.chips{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:46px;padding:0 18px;border-radius:99px;border:2px solid var(--cream);background:transparent;color:var(--cream);font:inherit;font-weight:900;font-size:16px;cursor:pointer;white-space:nowrap}
+.chip[hidden]{display:none}
+.chip.on{background:var(--yellow);border-color:var(--yellow);color:#2b1700}
+.chip:focus-visible{outline:4px solid var(--teal);outline-offset:2px}
+.none{display:none;background:var(--cream);color:#1d0b33;border-radius:var(--r);padding:20px;margin:24px 0;font-weight:700}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:8px}
+.sec-head .share{flex:0 0 auto;margin-bottom:18px}
+/* events */
+main{padding:0 0 10px}
+.sec-title{font-size:28px;font-weight:900;letter-spacing:-.03em;text-transform:uppercase;margin:16px 0 2px}
+.sec-sub{color:#d8c8f5;margin-bottom:8px;font-size:15px}
+.day{margin:18px 0}
+.day-h{font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.day-h span{display:inline-block;background:var(--cream);color:var(--ink);padding:7px 14px;border-radius:10px;font-weight:900;transform:rotate(-1.5deg)}
+.card{display:flex;gap:14px;background:var(--cream);color:#1d0b33;border-radius:var(--r);padding:16px;margin-bottom:16px;border-left:10px solid var(--pink);box-shadow:0 8px 0 rgba(0,0,0,.25)}
+.c-teal{border-color:var(--teal)}.c-yellow{border-color:var(--yellow)}.c-orange{border-color:var(--orange)}.c-pink{border-color:var(--pink)}
+.date{flex:0 0 62px;text-align:center;background:var(--ink);color:var(--cream);border-radius:16px;padding:8px 0;align-self:flex-start;line-height:1}
+.date span{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--yellow)}
+.date b{display:block;font-size:30px;font-weight:900;margin:3px 0}
+.body{min-width:0;flex:1}
+.tag{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:99px;color:#fff;margin-bottom:7px}
+.t-pink{background:var(--pink)}.t-teal{background:#008f7a}.t-yellow{background:#b07d00}.t-orange{background:#d75b00}
+h3{font-size:21px;line-height:1.12;font-weight:900;letter-spacing:-.02em;margin-bottom:6px;overflow-wrap:anywhere}
+.when{font-weight:800;color:#a3124f}
+.where{font-weight:600;margin-top:2px}
+.desc{margin:8px 0 6px}
+.meta{font-size:14px;color:#5a4672;margin-bottom:12px}
+.btn-details{background:var(--ink);color:var(--cream);min-height:52px;width:100%;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:7px}
+.tags .tag{margin-bottom:0}
+.free-badge{background:#0b6b3a;color:#fff;font-size:12px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+.sample-badge{background:#fff0c2;color:#4a3300;font-size:12px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:99px;border:2px dashed #b07d00}
+.c-featured{border-color:var(--yellow);background:#fff3c4;border-style:solid}
+.t-featured{background:#2b1700}
+.mini{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:flex-start}
+.share,.cal summary{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border-radius:99px;border:2px solid #1d0b33;background:transparent;color:#1d0b33;font:inherit;font-weight:800;font-size:15px;cursor:pointer;list-style:none}
+.cal summary::-webkit-details-marker{display:none}
+.cal{flex:1 1 0;min-width:0}
+.cal[open]{flex-basis:100%}
+.cal[open]+.share{flex:1 1 100%}
+.cal summary{width:100%}
+.cal-menu{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.cal-menu a{min-height:46px;display:flex;align-items:center;padding:0 16px;border-radius:14px;background:#fff;border:2px solid #1d0b33;font-weight:800;font-size:15px;text-decoration:none;color:#1d0b33}
+.share:focus-visible,.cal summary:focus-visible,.cal-menu a:focus-visible{outline:4px solid var(--teal);outline-offset:2px}
+.sec-head .share,.pill-share{border-color:var(--cream);color:var(--cream)}
+.pill-share{margin:6px 0}
+/* teaser + list */
+.panel{border-radius:28px;padding:26px 20px;margin:34px 0}
+.list-cta{background:linear-gradient(135deg,var(--pink),var(--violet));}
+.panel h2{font-size:32px;line-height:1;font-weight:900;letter-spacing:-.035em;text-transform:uppercase;margin-bottom:10px}
+.panel p{margin-bottom:16px;font-weight:600}
+.teaser{background:repeating-linear-gradient(45deg,#2b1250 0 14px,#33165c 14px 28px);border:3px dashed var(--yellow);text-align:center}
+.soon{display:inline-block;background:var(--yellow);color:#2b1700;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:13px;padding:6px 14px;border-radius:99px;margin-bottom:12px}
+.btn-off{background:#4a3470;color:#bda8e3;cursor:not-allowed;box-shadow:none;width:100%}
+/* form */
+form{background:var(--cream);color:#1d0b33;border-radius:var(--r);padding:20px;margin-top:6px}
+label{display:block;font-weight:800;margin:14px 0 6px;font-size:16px}
+.check{min-height:48px;align-items:center}
+label small{font-weight:600;color:#5a4672}
+input,select,textarea{width:100%;min-height:52px;border:3px solid #1d0b33;border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;background:#fff;color:#1d0b33}
+textarea{min-height:96px;resize:vertical}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:700;margin-top:16px}
+.check input{width:28px;height:28px;min-height:28px;flex:0 0 28px;margin-top:2px;accent-color:var(--pink)}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+form .btn{width:100%;margin-top:18px;background:var(--pink);color:#fff;box-shadow:0 5px 0 #a8164f}
+.note{font-size:14px;color:#5a4672;margin-top:12px}
+.form-intro{font-weight:700;margin:2px 0 4px}
+.check.opt{font-weight:600;color:#3d2a56}
+.msg{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;background:#fff0c2;color:#4a3300;font-weight:700}
+/* footer */
+footer{margin-top:40px;background:#0e0320;padding:0 0 110px}
+footer .wrap{padding-top:26px}
+footer .logo{margin-bottom:10px}
+footer p{color:#bda8e3;font-size:15px;margin-bottom:10px}
+footer a.pill{margin:6px 8px 6px 0}
+/* sticky mobile bar */
+.dock{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(22,6,43,.92);backdrop-filter:blur(8px);z-index:20;border-top:3px solid var(--pink)}
+.dock .btn{width:100%;min-height:54px;font-size:17px}
+@media (min-width:700px){
+  body{font-size:18px}
+  footer{padding-bottom:30px}
+  .dock{display:none}
+  .cta-row{flex-direction:row;max-width:none}
+  .hero-in{padding:14px 18px 84px}
+  .hero .s3{bottom:60px;right:20%}
+  .hero .s1{width:220px;height:220px;right:3%;top:120px}
+  .btn-details{width:auto;display:inline-flex}
+  .card{padding:20px;gap:20px}
+  .date{flex-basis:78px}.date b{font-size:38px}
+  h3{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="kente" aria-hidden="true"></div>
+
+<header class="hero">
+  <i class="s1" aria-hidden="true"></i><i class="s2" aria-hidden="true"></i><i class="s3" aria-hidden="true"></i>
+  <div class="wrap hero-in">
+    <div class="top">
+      <a class="logo" href="#top" id="top"><i aria-hidden="true"></i><span data-brand>SD Pop-Up Plug</span></a>
+      <a class="pill" href="#list">List free</a>
+    </div>
+    <span class="eyebrow">San Diego · Black-owned · Pop-ups</span>
+    <h1>Pull up. <em>Shop Black.</em> SD.</h1>
+    <p class="tag-line">Your free weekly plug for Black-owned pop-ups, markets and vendor nights across San Diego.</p>
+    <div class="cta-row">
+      <a class="btn btn-hot" href="#events" data-go="weekend">See this weekend's pop-ups</a>
+      <a class="btn btn-line" href="#list">List your event free</a>
+    </div>
+    <p class="count">Checked by hand. Updated Dec 4. New list every Thursday.</p>
+  </div>
+</header>
+<div class="kente" aria-hidden="true"></div>
+
+<main class="wrap" id="events">
+  <div class="chips-bar" id="chips-bar" role="group" aria-label="Filter events" hidden><div class="chips"><button class="chip on" type="button" data-f="all" aria-pressed="true">All</button><button class="chip" type="button" data-f="weekend" aria-pressed="false" hidden>This Weekend</button><button class="chip" type="button" data-f="free" aria-pressed="false">Free</button><button class="chip" type="button" data-f="cat:Food" aria-pressed="false">Food</button><button class="chip" type="button" data-f="cat:Art &amp; Makers" aria-pressed="false">Art &amp; Makers</button><button class="chip" type="button" data-f="cat:Wellness" aria-pressed="false">Wellness</button><button class="chip" type="button" data-f="cat:Family" aria-pressed="false">Family</button></div></div>
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title">Where to pull up</h2>
+      <p class="sec-sub">Tap an event for the latest from the host. Plans change, so check before you go.</p>
+    </div>
+  </div>
+  <p class="none" id="none" role="status">Nothing matches that one right now. Tap All to see everything, or <a href="#list">list your event free</a>.</p>
+  
+    <section class="day" data-end="2026-12-05T01:00" aria-label="Tonight · Fri Dec 4">
+      <h2 class="day-h"><span>Tonight · Fri Dec 4</span></h2>
+      
+      <article class="card c-pink" id="e-a-holiday-affair" data-start="2026-12-04T00:00" data-end="2026-12-05T01:00" data-cats="" data-free="0">
+        <div class="date" aria-hidden="true"><span>FRI</span><b>4</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-pink">Party</span></div>
+          <h3>A Holiday Affair</h3>
+          <p class="when">9 PM – 1 AM (into Sat)</p>
+          <p class="where">San Diego Made Factory, 2031 Commercial St · <b>Barrio Logan</b></p>
+          <p class="desc">SD Melanin&#x27;s dress-up holiday party: hip-hop, R&amp;B and Afrobeats, a free champagne toast and bites.</p>
+          <p class="meta">Host: SD Melanin</p>
+          <a class="btn btn-details" href="https://www.sdmelanin.com/events/a-holiday-affair" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for A Holiday Affair (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for A Holiday Affair</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=A%20Holiday%20Affair&amp;dates=20261204T210000/20261205T010000&amp;ctz=America%2FLos_Angeles&amp;location=San%20Diego%20Made%20Factory%2C%202031%20Commercial%20St%2C%20San%20Diego&amp;details=9%20PM%20%E2%80%93%201%20AM%20%28into%20Sat%29.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.sdmelanin.com/events/a-holiday-affair" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aa-holiday-affair-2026-12-04%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261204T210000%0D%0ADTEND%3A20261205T010000%0D%0ASUMMARY%3AA%20Holiday%20Affair%0D%0ALOCATION%3ASan%20Diego%20Made%20Factory%5C%2C%202031%20Commercial%20St%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A9%20PM%20%E2%80%93%201%20AM%20%28into%20Sat%29.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.sdmelanin.com/events/a-holiday-affair%0D%0AURL%3Ahttps%3A//www.sdmelanin.com/events/a-holiday-affair%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="a-holiday-affair.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="A Holiday Affair" data-text="A Holiday Affair · Tonight · Fri Dec 4 · Barrio Logan, San Diego" data-url="https://sdpopupplug.github.io/#e-a-holiday-affair">Share<span class="sr"> A Holiday Affair</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day sample" id="sample-slot" aria-label="Sample featured spot">
+      <article class="card c-featured">
+        <div class="date" aria-hidden="true"><span>YOUR</span><b>★</b><span>DATE</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-featured">Featured</span><span class="sample-badge">Sample spot</span></div>
+          <h3>Your event here</h3>
+          <p class="desc">Featured events sit near the top of the list with a bright badge. This is a sample, not a real event.</p>
+          <a class="btn btn-details" href="#list">Ask about a featured spot <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-05T14:00" aria-label="Sat Dec 5">
+      <h2 class="day-h"><span>Sat Dec 5</span></h2>
+      
+      <article class="card c-teal" id="e-ascendkemet-city-heights-farmers-market" data-start="2026-12-05T00:00" data-end="2026-12-05T14:00" data-cats="Food|Art &amp; Makers|Wellness" data-free="0">
+        <div class="date" aria-hidden="true"><span>SAT</span><b>5</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-teal">Market</span></div>
+          <h3>ASCENDKemet City Heights Farmers&#x27; Market</h3>
+          <p class="when">10 AM – 2 PM · every Saturday</p>
+          <p class="where">4325 Wightman St · <b>City Heights</b></p>
+          <p class="desc">Weekly open-air market built by and for San Diego&#x27;s Black, Indigenous and people-of-color community: produce, artisans, food and wellness.</p>
+          <p class="meta">Host: ASCENDtials · BIPOC-centered market; takes SNAP/EBT</p>
+          <a class="btn btn-details" href="https://ascendtials.org/farmers-market/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for ASCENDKemet City Heights Farmers&#x27; Market (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for ASCENDKemet City Heights Farmers&#x27; Market</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ASCENDKemet%20City%20Heights%20Farmers%27%20Market&amp;dates=20261205T100000/20261205T140000&amp;ctz=America%2FLos_Angeles&amp;location=4325%20Wightman%20St%2C%20San%20Diego&amp;details=10%20AM%20%E2%80%93%202%20PM%20%C2%B7%20every%20Saturday.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//ascendtials.org/farmers-market/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aascendkemet-city-heights-farmers-market-2026-12-05%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261205T100000%0D%0ADTEND%3A20261205T140000%0D%0ASUMMARY%3AASCENDKemet%20City%20Heights%20Farmers%27%20Market%0D%0ALOCATION%3A4325%20Wightman%20St%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A10%20AM%20%E2%80%93%202%20PM%20%C2%B7%20every%20Saturday.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//ascendtials.org/farmers-market/%0D%0AURL%3Ahttps%3A//ascendtials.org/farmers-market/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="ascendkemet-city-heights-farmers-market.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="ASCENDKemet City Heights Farmers&#x27; Market" data-text="ASCENDKemet City Heights Farmers&#x27; Market · Sat Dec 5 · City Heights, San Diego" data-url="https://sdpopupplug.github.io/#e-ascendkemet-city-heights-farmers-market">Share<span class="sr"> ASCENDKemet City Heights Farmers&#x27; Market</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-06T14:00" aria-label="Sun Dec 6">
+      <h2 class="day-h"><span>Sun Dec 6</span></h2>
+      
+      <article class="card c-teal" id="e-ascendkemet-broadway-pier-farmers-market" data-start="2026-12-06T00:00" data-end="2026-12-06T14:00" data-cats="Food|Art &amp; Makers" data-free="0">
+        <div class="date" aria-hidden="true"><span>SUN</span><b>6</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-teal">Market</span></div>
+          <h3>ASCENDKemet Broadway Pier Farmers&#x27; Market</h3>
+          <p class="when">10 AM – 2 PM · Sundays, Nov – Mar</p>
+          <p class="where">Broadway Pier · <b>Downtown Embarcadero</b></p>
+          <p class="desc">The same collective&#x27;s seasonal Sunday market on the bay, with local vendors, artisans and fresh food.</p>
+          <p class="meta">Host: ASCENDtials · Host page lists this as a weekly Sunday market, no exact address yet</p>
+          <a class="btn btn-details" href="https://ascendtials.org/farmers-market/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for ASCENDKemet Broadway Pier Farmers&#x27; Market (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for ASCENDKemet Broadway Pier Farmers&#x27; Market</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=ASCENDKemet%20Broadway%20Pier%20Farmers%27%20Market&amp;dates=20261206T100000/20261206T140000&amp;ctz=America%2FLos_Angeles&amp;location=Broadway%20Pier%2C%20San%20Diego&amp;details=10%20AM%20%E2%80%93%202%20PM%20%C2%B7%20Sundays%2C%20Nov%20%E2%80%93%20Mar.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//ascendtials.org/farmers-market/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Aascendkemet-broadway-pier-farmers-market-2026-12-06%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261206T100000%0D%0ADTEND%3A20261206T140000%0D%0ASUMMARY%3AASCENDKemet%20Broadway%20Pier%20Farmers%27%20Market%0D%0ALOCATION%3ABroadway%20Pier%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A10%20AM%20%E2%80%93%202%20PM%20%C2%B7%20Sundays%5C%2C%20Nov%20%E2%80%93%20Mar.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//ascendtials.org/farmers-market/%0D%0AURL%3Ahttps%3A//ascendtials.org/farmers-market/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="ascendkemet-broadway-pier-farmers-market.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="ASCENDKemet Broadway Pier Farmers&#x27; Market" data-text="ASCENDKemet Broadway Pier Farmers&#x27; Market · Sun Dec 6 · Downtown Embarcadero, San Diego" data-url="https://sdpopupplug.github.io/#e-ascendkemet-broadway-pier-farmers-market">Share<span class="sr"> ASCENDKemet Broadway Pier Farmers&#x27; Market</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-08T20:00" aria-label="Tue Dec 8">
+      <h2 class="day-h"><span>Tue Dec 8</span></h2>
+      
+      <article class="card c-yellow" id="e-tuesday-roll-with-black-skate-san-diego" data-start="2026-12-08T00:00" data-end="2026-12-08T20:00" data-cats="" data-free="1">
+        <div class="date" aria-hidden="true"><span>TUE</span><b>8</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-yellow">Community</span><span class="free-badge">Free</span></div>
+          <h3>Tuesday Roll with Black Skate San Diego</h3>
+          <p class="when">5:30 – 8 PM · every Tuesday</p>
+          <p class="where">Liberty Station, 2620 Truxtun Rd · <b>Point Loma</b></p>
+          <p class="desc">Free beginner-friendly roller skating lessons, with rental skates on hand. Weekly, so you can drop in any Tuesday.</p>
+          <p class="meta">Host: Black Skate San Diego · Free · reserve rentals ahead</p>
+          <a class="btn btn-details" href="https://www.blackskate.org/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for Tuesday Roll with Black Skate San Diego (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for Tuesday Roll with Black Skate San Diego</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Tuesday%20Roll%20with%20Black%20Skate%20San%20Diego&amp;dates=20261208T173000/20261208T200000&amp;ctz=America%2FLos_Angeles&amp;location=Liberty%20Station%2C%202620%20Truxtun%20Rd%2C%20San%20Diego&amp;details=5%3A30%20%E2%80%93%208%20PM%20%C2%B7%20every%20Tuesday.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.blackskate.org/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Atuesday-roll-with-black-skate-san-diego-2026-12-08%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261208T173000%0D%0ADTEND%3A20261208T200000%0D%0ASUMMARY%3ATuesday%20Roll%20with%20Black%20Skate%20San%20Diego%0D%0ALOCATION%3ALiberty%20Station%5C%2C%202620%20Truxtun%20Rd%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A5%3A30%20%E2%80%93%208%20PM%20%C2%B7%20every%20Tuesday.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.blackskate.org/%0D%0AURL%3Ahttps%3A//www.blackskate.org/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="tuesday-roll-with-black-skate-san-diego.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="Tuesday Roll with Black Skate San Diego" data-text="Tuesday Roll with Black Skate San Diego · Tue Dec 8 · Point Loma, San Diego" data-url="https://sdpopupplug.github.io/#e-tuesday-roll-with-black-skate-san-diego">Share<span class="sr"> Tuesday Roll with Black Skate San Diego</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-11T21:00" aria-label="Fri Dec 11">
+      <h2 class="day-h"><span>Fri Dec 11</span></h2>
+      
+      <article class="card c-yellow" id="e-the-black-wellness-holiday-social" data-start="2026-12-11T00:00" data-end="2026-12-11T21:00" data-cats="Wellness" data-free="0">
+        <div class="date" aria-hidden="true"><span>FRI</span><b>11</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-yellow">Community</span></div>
+          <h3>The Black Wellness Holiday Social</h3>
+          <p class="when">6:30 – 9 PM</p>
+          <p class="where">Southeastern Live Well Center, 5101 Market St · <b>Southeast San Diego</b></p>
+          <p class="desc">An evening for San Diego&#x27;s Black wellness pros to celebrate the year, connect and plan for 2027.</p>
+          <p class="meta">Host: Fit, Black, and Educated, Inc · Made for Black wellness professionals</p>
+          <a class="btn btn-details" href="https://www.eventbrite.com/e/the-black-wellness-holiday-social-tickets-2005516596126" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for The Black Wellness Holiday Social (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for The Black Wellness Holiday Social</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=The%20Black%20Wellness%20Holiday%20Social&amp;dates=20261211T183000/20261211T210000&amp;ctz=America%2FLos_Angeles&amp;location=Southeastern%20Live%20Well%20Center%2C%205101%20Market%20St%2C%20San%20Diego&amp;details=6%3A30%20%E2%80%93%209%20PM.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.eventbrite.com/e/the-black-wellness-holiday-social-tickets-2005516596126" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Athe-black-wellness-holiday-social-2026-12-11%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261211T183000%0D%0ADTEND%3A20261211T210000%0D%0ASUMMARY%3AThe%20Black%20Wellness%20Holiday%20Social%0D%0ALOCATION%3ASoutheastern%20Live%20Well%20Center%5C%2C%205101%20Market%20St%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A6%3A30%20%E2%80%93%209%20PM.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.eventbrite.com/e/the-black-wellness-holiday-social-tickets-2005516596126%0D%0AURL%3Ahttps%3A//www.eventbrite.com/e/the-black-wellness-holiday-social-tickets-2005516596126%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="the-black-wellness-holiday-social.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="The Black Wellness Holiday Social" data-text="The Black Wellness Holiday Social · Fri Dec 11 · Southeast San Diego, San Diego" data-url="https://sdpopupplug.github.io/#e-the-black-wellness-holiday-social">Share<span class="sr"> The Black Wellness Holiday Social</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-12T15:30" aria-label="Sat Dec 12">
+      <h2 class="day-h"><span>Sat Dec 12</span></h2>
+      
+      <article class="card c-orange" id="e-mob-the-business-holiday-bus-tour" data-start="2026-12-12T00:00" data-end="2026-12-12T15:30" data-cats="Art &amp; Makers" data-free="0">
+        <div class="date" aria-hidden="true"><span>SAT</span><b>12</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-orange">Pop-up tour</span></div>
+          <h3>MOB the Business Holiday Bus Tour</h3>
+          <p class="when">9 AM – 3:30 PM</p>
+          <p class="where">Meets at Fam Mart lot, 1755 Euclid Ave · <b>Southeast San Diego</b></p>
+          <p class="desc">Ride a bus to five stops to shop small, meet the owners and pitch your own business on board. Their June tour visited Black-owned shops.</p>
+          <p class="meta">Host: Women of Southeast · $45 ticket · seats limited</p>
+          <a class="btn btn-details" href="https://www.eventbrite.com/e/mob-the-business-bus-tour-holiday-edition-hosted-by-women-of-southeast-tickets-2004732117730" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for MOB the Business Holiday Bus Tour (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for MOB the Business Holiday Bus Tour</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=MOB%20the%20Business%20Holiday%20Bus%20Tour&amp;dates=20261212T090000/20261212T153000&amp;ctz=America%2FLos_Angeles&amp;location=Meets%20at%20Fam%20Mart%20lot%2C%201755%20Euclid%20Ave%2C%20San%20Diego&amp;details=9%20AM%20%E2%80%93%203%3A30%20PM.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.eventbrite.com/e/mob-the-business-bus-tour-holiday-edition-hosted-by-women-of-southeast-tickets-2004732117730" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Amob-the-business-holiday-bus-tour-2026-12-12%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261212T090000%0D%0ADTEND%3A20261212T153000%0D%0ASUMMARY%3AMOB%20the%20Business%20Holiday%20Bus%20Tour%0D%0ALOCATION%3AMeets%20at%20Fam%20Mart%20lot%5C%2C%201755%20Euclid%20Ave%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A9%20AM%20%E2%80%93%203%3A30%20PM.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.eventbrite.com/e/mob-the-business-bus-tour-holiday-edition-hosted-by-women-of-southeast-tickets-2004732117730%0D%0AURL%3Ahttps%3A//www.eventbrite.com/e/mob-the-business-bus-tour-holiday-edition-hosted-by-women-of-southeast-tickets-2004732117730%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="mob-the-business-holiday-bus-tour.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="MOB the Business Holiday Bus Tour" data-text="MOB the Business Holiday Bus Tour · Sat Dec 12 · Southeast San Diego, San Diego" data-url="https://sdpopupplug.github.io/#e-mob-the-business-holiday-bus-tour">Share<span class="sr"> MOB the Business Holiday Bus Tour</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-13T17:00" aria-label="Sun Dec 13">
+      <h2 class="day-h"><span>Sun Dec 13</span></h2>
+      
+      <article class="card c-teal" id="e-community-market-at-worldbeat-center" data-start="2026-12-13T00:00" data-end="2026-12-13T17:00" data-cats="Food|Art &amp; Makers|Wellness" data-free="1">
+        <div class="date" aria-hidden="true"><span>SUN</span><b>13</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-teal">Market</span><span class="free-badge">Free</span></div>
+          <h3>Community Market at WorldBeat Center</h3>
+          <p class="when">11 AM – 4 or 5 PM (listings differ)</p>
+          <p class="where">WorldBeat Cultural Center, 2100 Park Blvd · <b>Balboa Park</b></p>
+          <p class="desc">Monthly second-Sunday market: handmade art, clothing, plants, food and massage, at the African-diaspora arts center.</p>
+          <p class="meta">Host: WorldBeat Cultural Center · Free to enter</p>
+          <a class="btn btn-details" href="https://balboapark.org/event/community-market/2026-12-13/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for Community Market at WorldBeat Center (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for Community Market at WorldBeat Center</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Community%20Market%20at%20WorldBeat%20Center&amp;dates=20261213T110000/20261213T170000&amp;ctz=America%2FLos_Angeles&amp;location=WorldBeat%20Cultural%20Center%2C%202100%20Park%20Blvd%2C%20San%20Diego&amp;details=11%20AM%20%E2%80%93%204%20or%205%20PM%20%28listings%20differ%29.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//balboapark.org/event/community-market/2026-12-13/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Acommunity-market-at-worldbeat-center-2026-12-13%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261213T110000%0D%0ADTEND%3A20261213T170000%0D%0ASUMMARY%3ACommunity%20Market%20at%20WorldBeat%20Center%0D%0ALOCATION%3AWorldBeat%20Cultural%20Center%5C%2C%202100%20Park%20Blvd%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A11%20AM%20%E2%80%93%204%20or%205%20PM%20%28listings%20differ%29.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//balboapark.org/event/community-market/2026-12-13/%0D%0AURL%3Ahttps%3A//balboapark.org/event/community-market/2026-12-13/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="community-market-at-worldbeat-center.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="Community Market at WorldBeat Center" data-text="Community Market at WorldBeat Center · Sun Dec 13 · Balboa Park, San Diego" data-url="https://sdpopupplug.github.io/#e-community-market-at-worldbeat-center">Share<span class="sr"> Community Market at WorldBeat Center</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-19T02:00" aria-label="Fri Dec 18">
+      <h2 class="day-h"><span>Fri Dec 18</span></h2>
+      
+      <article class="card c-pink" id="e-now-that-s-r-b" data-start="2026-12-18T00:00" data-end="2026-12-19T02:00" data-cats="" data-free="0">
+        <div class="date" aria-hidden="true"><span>FRI</span><b>18</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-pink">Party</span></div>
+          <h3>Now That&#x27;s R&amp;B</h3>
+          <p class="when">9:30 PM – 2 AM (into Sat)</p>
+          <p class="where">3796 Fifth Ave · <b>Hillcrest</b></p>
+          <p class="desc">SD Melanin&#x27;s year-end R&amp;B night: one dance floor of the songs you grew up on.</p>
+          <p class="meta">Host: SD Melanin · 21+ · tickets non-refundable</p>
+          <a class="btn btn-details" href="https://www.sdmelanin.com/events/now-thats-rb-dec-18-2026" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for Now That&#x27;s R&amp;B (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for Now That&#x27;s R&amp;B</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Now%20That%27s%20R%26B&amp;dates=20261218T213000/20261219T020000&amp;ctz=America%2FLos_Angeles&amp;location=3796%20Fifth%20Ave%2C%20San%20Diego&amp;details=9%3A30%20PM%20%E2%80%93%202%20AM%20%28into%20Sat%29.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.sdmelanin.com/events/now-thats-rb-dec-18-2026" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Anow-that-s-r-b-2026-12-18%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261218T213000%0D%0ADTEND%3A20261219T020000%0D%0ASUMMARY%3ANow%20That%27s%20R%26B%0D%0ALOCATION%3A3796%20Fifth%20Ave%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A9%3A30%20PM%20%E2%80%93%202%20AM%20%28into%20Sat%29.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.sdmelanin.com/events/now-thats-rb-dec-18-2026%0D%0AURL%3Ahttps%3A//www.sdmelanin.com/events/now-thats-rb-dec-18-2026%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="now-that-s-r-b.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="Now That&#x27;s R&amp;B" data-text="Now That&#x27;s R&amp;B · Fri Dec 18 · Hillcrest, San Diego" data-url="https://sdpopupplug.github.io/#e-now-that-s-r-b">Share<span class="sr"> Now That&#x27;s R&amp;B</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2026-12-29T21:00" aria-label="Sat Dec 26">
+      <h2 class="day-h"><span>Sat Dec 26</span></h2>
+      
+      <article class="card c-yellow" id="e-kwanzaa-camp-for-kids-and-everybody-else" data-start="2026-12-26T00:00" data-end="2026-12-26T16:30" data-cats="Family" data-free="1">
+        <div class="date" aria-hidden="true"><span>SAT</span><b>26</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-yellow">Community</span><span class="free-badge">Free</span></div>
+          <h3>Kwanzaa Camp for Kids (and Everybody Else)</h3>
+          <p class="when">1 – 4 PM</p>
+          <p class="where">WorldBeat Cultural Center, 2100 Park Blvd · <b>Balboa Park</b></p>
+          <p class="desc">Opening day of Kwanzaa with drumming, mask-making, capoeira and storytelling for families. Kwanzaa turns 60 this year.</p>
+          <p class="meta">Host: WorldBeat Cultural Center · Free · sign up ahead</p>
+          <a class="btn btn-details" href="https://www.worldbeatcenter.org/event/kwanzaa-camp-2/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for Kwanzaa Camp for Kids (and Everybody Else) (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for Kwanzaa Camp for Kids (and Everybody Else)</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Kwanzaa%20Camp%20for%20Kids%20%28and%20Everybody%20Else%29&amp;dates=20261226T130000/20261226T160000&amp;ctz=America%2FLos_Angeles&amp;location=WorldBeat%20Cultural%20Center%2C%202100%20Park%20Blvd%2C%20San%20Diego&amp;details=1%20%E2%80%93%204%20PM.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/kwanzaa-camp-2/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3Akwanzaa-camp-for-kids-and-everybody-else-2026-12-26%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20261226T130000%0D%0ADTEND%3A20261226T160000%0D%0ASUMMARY%3AKwanzaa%20Camp%20for%20Kids%20%28and%20Everybody%20Else%29%0D%0ALOCATION%3AWorldBeat%20Cultural%20Center%5C%2C%202100%20Park%20Blvd%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A1%20%E2%80%93%204%20PM.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/kwanzaa-camp-2/%0D%0AURL%3Ahttps%3A//www.worldbeatcenter.org/event/kwanzaa-camp-2/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="kwanzaa-camp-for-kids-and-everybody-else.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="Kwanzaa Camp for Kids (and Everybody Else)" data-text="Kwanzaa Camp for Kids (and Everybody Else) · Sat Dec 26 · Balboa Park, San Diego" data-url="https://sdpopupplug.github.io/#e-kwanzaa-camp-for-kids-and-everybody-else">Share<span class="sr"> Kwanzaa Camp for Kids (and Everybody Else)</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card c-orange" id="e-46th-annual-kwanzaa-celebration" data-start="2026-12-26T00:00" data-end="2026-12-29T21:00" data-cats="Food" data-free="1">
+        <div class="date" aria-hidden="true"><span>SAT</span><b>26</b><span>DEC</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-orange">Festival</span><span class="free-badge">Free</span></div>
+          <h3>46th Annual Kwanzaa Celebration</h3>
+          <p class="when">Dec 26 – 29 · doors 6 PM, program 6:30 PM</p>
+          <p class="where">WorldBeat Cultural Center, 2100 Park Blvd · <b>Balboa Park</b></p>
+          <p class="desc">Four nights of candle lighting, drumming, poetry and music, plus a shared Karamu feast and the first Kwanzaa Awards.</p>
+          <p class="meta">Host: WorldBeat Cultural Center · Free · RSVP encouraged</p>
+          <a class="btn btn-details" href="https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for 46th Annual Kwanzaa Celebration (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for 46th Annual Kwanzaa Celebration</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=46th%20Annual%20Kwanzaa%20Celebration&amp;dates=20261226/20261230&amp;ctz=America%2FLos_Angeles&amp;location=WorldBeat%20Cultural%20Center%2C%202100%20Park%20Blvd%2C%20San%20Diego&amp;details=Dec%2026%20%E2%80%93%2029%20%C2%B7%20doors%206%20PM%2C%20program%206%3A30%20PM.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A46th-annual-kwanzaa-celebration-2026-12-26%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20261226%0D%0ADTEND%3BVALUE%3DDATE%3A20261230%0D%0ASUMMARY%3A46th%20Annual%20Kwanzaa%20Celebration%0D%0ALOCATION%3AWorldBeat%20Cultural%20Center%5C%2C%202100%20Park%20Blvd%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3ADec%2026%20%E2%80%93%2029%20%C2%B7%20doors%206%20PM%5C%2C%20program%206%3A30%20PM.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/%0D%0AURL%3Ahttps%3A//www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="46th-annual-kwanzaa-celebration.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="46th Annual Kwanzaa Celebration" data-text="46th Annual Kwanzaa Celebration · Sat Dec 26 · Balboa Park, San Diego" data-url="https://sdpopupplug.github.io/#e-46th-annual-kwanzaa-celebration">Share<span class="sr"> 46th Annual Kwanzaa Celebration</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2027-01-16T15:00" aria-label="Sat Jan 16">
+      <h2 class="day-h"><span>Sat Jan 16</span></h2>
+      
+      <article class="card c-orange" id="e-45th-annual-mlk-parade-5k-and-festival" data-start="2027-01-16T00:00" data-end="2027-01-16T15:00" data-cats="" data-free="0">
+        <div class="date" aria-hidden="true"><span>SAT</span><b>16</b><span>JAN</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-orange">Festival</span></div>
+          <h3>45th Annual MLK Parade, 5K and Festival</h3>
+          <p class="when">Parade 10 AM</p>
+          <p class="where">Sixth Ave, Balboa Park · <b>Balboa Park</b></p>
+          <p class="desc">San Diego&#x27;s big MLK Day parade, with a 5K walk/run and a festival. The host takes vendor sign-ups on its page.</p>
+          <p class="meta">Host: Alpha Phi Alpha, Zeta Sigma Lambda chapter · Other listings say Jan 17, so check the host page</p>
+          <a class="btn btn-details" href="https://www.sandiegoalphas.com/mlk-parade" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for 45th Annual MLK Parade, 5K and Festival (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for 45th Annual MLK Parade, 5K and Festival</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=45th%20Annual%20MLK%20Parade%2C%205K%20and%20Festival&amp;dates=20270116/20270117&amp;ctz=America%2FLos_Angeles&amp;location=Sixth%20Ave%2C%20Balboa%20Park%2C%20San%20Diego&amp;details=Parade%2010%20AM.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.sandiegoalphas.com/mlk-parade" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A45th-annual-mlk-parade-5k-and-festival-2027-01-16%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3BVALUE%3DDATE%3A20270116%0D%0ADTEND%3BVALUE%3DDATE%3A20270117%0D%0ASUMMARY%3A45th%20Annual%20MLK%20Parade%5C%2C%205K%20and%20Festival%0D%0ALOCATION%3ASixth%20Ave%5C%2C%20Balboa%20Park%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3AParade%2010%20AM.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.sandiegoalphas.com/mlk-parade%0D%0AURL%3Ahttps%3A//www.sandiegoalphas.com/mlk-parade%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="45th-annual-mlk-parade-5k-and-festival.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="45th Annual MLK Parade, 5K and Festival" data-text="45th Annual MLK Parade, 5K and Festival · Sat Jan 16 · Balboa Park, San Diego" data-url="https://sdpopupplug.github.io/#e-45th-annual-mlk-parade-5k-and-festival">Share<span class="sr"> 45th Annual MLK Parade, 5K and Festival</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section class="day" data-end="2027-01-18T17:00" aria-label="Mon Jan 18">
+      <h2 class="day-h"><span>Mon Jan 18</span></h2>
+      
+      <article class="card c-orange" id="e-38th-annual-mlk-day-celebration" data-start="2027-01-18T00:00" data-end="2027-01-18T17:00" data-cats="" data-free="0">
+        <div class="date" aria-hidden="true"><span>MON</span><b>18</b><span>JAN</span></div>
+        <div class="body">
+          <div class="tags"><span class="tag t-orange">Festival</span></div>
+          <h3>38th Annual MLK Day Celebration</h3>
+          <p class="when">12 – 5 PM (doors 11:30 AM)</p>
+          <p class="where">WorldBeat Cultural Center, 2100 Park Blvd · <b>Balboa Park</b></p>
+          <p class="desc">Live music, drum and dance, speakers and a vendor expo in honor of Dr. King.</p>
+          <p class="meta">Host: WorldBeat Cultural Center · Host&#x27;s page shows both Jan 18 and Jan 19, so confirm before you go</p>
+          <a class="btn btn-details" href="https://www.worldbeatcenter.org/event/38th-annual-martin-luther-king-day-celebration/" target="_blank" rel="noopener noreferrer">Get the details <span aria-hidden="true">↗</span><span class="sr"> for 38th Annual MLK Day Celebration (opens host's page)</span></a>
+          <div class="mini">
+            <details class="cal"><summary>＋ Calendar<span class="sr"> for 38th Annual MLK Day Celebration</span></summary>
+              <div class="cal-menu"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=38th%20Annual%20MLK%20Day%20Celebration&amp;dates=20270118T120000/20270118T170000&amp;ctz=America%2FLos_Angeles&amp;location=WorldBeat%20Cultural%20Center%2C%202100%20Park%20Blvd%2C%20San%20Diego&amp;details=12%20%E2%80%93%205%20PM%20%28doors%2011%3A30%20AM%29.%20Details%20can%20change%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/38th-annual-martin-luther-king-day-celebration/" target="_blank" rel="noopener noreferrer">Google Calendar</a><a href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-//SD%20Pop-Up%20Plug//EN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A38th-annual-mlk-day-celebration-2027-01-18%40sdpopupplug.github.io%0D%0ADTSTAMP%3A20261204T224156Z%0D%0ADTSTART%3A20270118T120000%0D%0ADTEND%3A20270118T170000%0D%0ASUMMARY%3A38th%20Annual%20MLK%20Day%20Celebration%0D%0ALOCATION%3AWorldBeat%20Cultural%20Center%5C%2C%202100%20Park%20Blvd%5C%2C%20San%20Diego%0D%0ADESCRIPTION%3A12%20%E2%80%93%205%20PM%20%28doors%2011%3A30%20AM%29.%20Details%20can%20change%5C%2C%20check%20the%20host%20page%3A%20https%3A//www.worldbeatcenter.org/event/38th-annual-martin-luther-king-day-celebration/%0D%0AURL%3Ahttps%3A//www.worldbeatcenter.org/event/38th-annual-martin-luther-king-day-celebration/%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="38th-annual-mlk-day-celebration.ics">Apple or Outlook (.ics)</a></div>
+            </details>
+            <button class="share" type="button" data-title="38th Annual MLK Day Celebration" data-text="38th Annual MLK Day Celebration · Mon Jan 18 · Balboa Park, San Diego" data-url="https://sdpopupplug.github.io/#e-38th-annual-mlk-day-celebration">Share<span class="sr"> 38th Annual MLK Day Celebration</span></button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  <section class="panel teaser" aria-labelledby="feat-h">
+    <span class="soon">Want the top spot?</span>
+    <h2 id="feat-h">Get seen first.</h2>
+    <p>Featured spots put your event near the top with a bright badge. Tell us you're interested and we'll reach out when they open. Listing stays free.</p>
+    <!-- No checkout exists yet: the button just jumps to the form, which has an optional "featured" checkbox. -->
+    <a class="btn btn-hot" href="#list">I want a featured spot</a>
+  </section>
+
+  <section class="panel list-cta" id="list" aria-labelledby="list-h">
+    <h2 id="list-h">Got a pop-up? Get on the list. Free.</h2>
+    <p>Vendors, makers and hosts: send us your Black-owned or Black-hosted pop-up, market or vendor night in San Diego. We'll check it and send shoppers straight to your page.</p>
+    <!--
+      FORM NOTE: this is a plain HTML form. The action below is a PLACEHOLDER.
+      Later, wire it to a form service (create the endpoint there, then paste its URL into action="").
+      Until then the script at the bottom blocks sending, so nothing is posted anywhere.
+    -->
+    <form id="submit-form" action="https://formsubmit.co/blackaneseboyy-wchzf3@mail.grokbot.com" method="post">
+      <input type="hidden" name="_subject" value="New SD Pop-Up Plug event">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://sdpopupplug.github.io/?sent=1#list">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <p class="form-intro">Tell us the basics. We'll confirm it, then put it on the list.</p>
+      <label for="f-name">Event name</label>
+      <input id="f-name" name="event_name" type="text" required autocomplete="off">
+      <label for="f-date">Date</label>
+      <input id="f-date" name="event_date" type="date" required>
+      <label for="f-time">Time <small>(for example 11 AM – 4 PM)</small></label>
+      <input id="f-time" name="event_time" type="text" required>
+      <label for="f-where">Venue or neighborhood</label>
+      <input id="f-where" name="venue" type="text" required autocomplete="off">
+      <label for="f-link">Link to your page <small>(your site, Eventbrite or similar)</small></label>
+      <input id="f-link" name="details_link" type="url" inputmode="url" placeholder="https://" required>
+      <label for="f-desc">One line about it</label>
+      <textarea id="f-desc" name="description" maxlength="200"></textarea>
+      <label for="f-host">Host or business name</label>
+      <input id="f-host" name="host" type="text" required autocomplete="organization">
+      <label for="f-contact">Best way to reach you <small>(only used to confirm your listing)</small></label>
+      <input id="f-contact" name="contact" type="text" required autocomplete="email">
+      <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="website_hp" type="text" tabindex="-1" autocomplete="off"></div>
+      <label class="check"><input type="checkbox" name="black_owned_or_hosted" value="yes" required><span>This event is Black-owned or Black-hosted.</span></label>
+      <label class="check"><input type="checkbox" name="ok_to_list" value="yes" required><span>OK to list it with a link back to my page.</span></label>
+      <label class="check opt"><input type="checkbox" name="featured_interest" value="yes"><span>Tell me when featured spots open (optional).</span></label>
+      <button class="btn" type="submit">Put my event on the list</button>
+      <p class="msg" id="form-msg" role="status"></p>
+      <p class="note">We only list events we can confirm. Your flyers and photos stay yours. We link to your page instead of copying it.</p>
+    </form>
+  </section>
+</main>
+
+<div class="kente" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><i aria-hidden="true"></i><span data-brand>SD Pop-Up Plug</span></a>
+    <p>Made in San Diego for the culture. A free weekly plug for Black-owned pop-ups, markets and vendor nights. Show up, shop local, bring a friend.</p>
+    <p>Details can change. Always check the host's page before you go. Hosts own their events, and this site isn't affiliated with them.</p>
+    <a class="pill" href="#events">See pop-ups</a><a class="pill" href="#list">List your event free</a><button class="share pill-share" type="button" data-title="SD Pop-Up Plug" data-text="Black-owned pop-ups in San Diego, updated every Thursday" data-url="https://sdpopupplug.github.io/">Share this site</button>
+    <p style="margin-top:16px">© <span id="yr">2026</span> <span data-brand>SD Pop-Up Plug</span></p>
+  </div>
+</footer>
+
+<div class="dock"><a class="btn btn-hot" href="#list">List your event free</a></div>
+
+<script>
+/* ===== CHANGE THE BRAND NAME HERE (one place) ===== */
+const BRAND = "SD Pop-Up Plug";
+/* ================================================== */
+document.querySelectorAll("[data-brand]").forEach(function(el){el.textContent = BRAND;});
+document.title = "Black-owned pop-ups in San Diego this weekend | " + BRAND;
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* Filters, past-event hiding, share. Times are San Diego time. */
+(function(){
+  var fmt = new Intl.DateTimeFormat("en-CA", {timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+  var p = {}; fmt.formatToParts(new Date()).forEach(function(x){p[x.type]=x.value;});
+  var today = p.year+"-"+p.month+"-"+p.day, now = today+"T"+p.hour+":"+p.minute;
+  function addDays(d,n){var t=new Date(d+"T12:00:00Z");t.setUTCDate(t.getUTCDate()+n);return t.toISOString().slice(0,10);}
+  var dow = new Date(today+"T12:00:00Z").getUTCDay();             /* 0 Sun .. 6 Sat */
+  var fri = dow===5 ? today : dow===6 ? addDays(today,-1) : dow===0 ? addDays(today,-2) : addDays(today,5-dow);
+  var wkStart = fri+"T17:00", wkEnd = addDays(fri,2)+"T23:59";
+  var cards = [].slice.call(document.querySelectorAll(".card[data-end]"));
+  var days = [].slice.call(document.querySelectorAll(".day:not(.sample)"));
+  var sample = document.getElementById("sample-slot");
+  var chips = [].slice.call(document.querySelectorAll(".chip"));
+  var none = document.getElementById("none");
+  function matches(c,f){
+    if (f==="all") return true;
+    if (f==="weekend") return c.dataset.start <= wkEnd && c.dataset.end >= wkStart;
+    if (f==="free") return c.dataset.free==="1";
+    if (f.indexOf("cat:")===0) return c.dataset.cats.split("|").indexOf(f.slice(4))>-1;
+    return true;
+  }
+  function apply(f){
+    var shown = 0;
+    cards.forEach(function(c){
+      var past = c.dataset.end < now;
+      var ok = !past && matches(c,f);
+      c.hidden = !ok; if (ok) shown++;
+    });
+    days.forEach(function(d){ d.hidden = !d.querySelector(".card:not([hidden])"); });
+    if (sample) sample.hidden = (f!=="all");
+    none.style.display = shown ? "none" : "block";
+    chips.forEach(function(ch){
+      var on = ch.dataset.f===f; ch.classList.toggle("on",on); ch.setAttribute("aria-pressed",on?"true":"false");
+    });
+  }
+  /* hide chips that match nothing upcoming */
+  chips.forEach(function(ch){
+    var f = ch.dataset.f; if (f==="all") return;
+    var n = cards.filter(function(c){return c.dataset.end>=now && matches(c,f);}).length;
+    ch.hidden = (n===0);
+  });
+  document.getElementById("chips-bar").hidden = false;
+  chips.forEach(function(ch){ ch.addEventListener("click", function(){ apply(ch.dataset.f); }); });
+  var go = document.querySelector("[data-go=weekend]");
+  if (go) go.addEventListener("click", function(){
+    var wc = document.querySelector('.chip[data-f="weekend"]');
+    apply(wc && !wc.hidden ? "weekend" : "all");
+  });
+  /* "Tonight" only on the day itself */
+  days.forEach(function(d){
+    var first = d.querySelector(".card"); if (!first) return;
+    var h = d.querySelector(".day-h span");
+    if (h && /^Tonight · /.test(h.textContent) && first.dataset.start.slice(0,10)!==today) h.textContent = h.textContent.replace(/^Tonight · /,"");
+  });
+  apply("all");
+  /* share buttons: phone share sheet if there is one, else copy the link */
+  document.addEventListener("click", function(ev){
+    var b = ev.target.closest(".share"); if (!b) return;
+    var data = {title:b.dataset.title, text:b.dataset.text, url:b.dataset.url};
+    var orig = b.firstChild.textContent;
+    function done(msg){ b.firstChild.textContent = msg; setTimeout(function(){b.firstChild.textContent = orig;}, 2200); }
+    function copy(){
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(data.url).then(function(){done("Link copied!");}, function(){window.prompt("Copy this link:", data.url);});
+      else window.prompt("Copy this link:", data.url);
+    }
+    if (navigator.share) navigator.share(data).catch(function(err){ if (!err || err.name!=="AbortError") copy(); }); else copy();
+  });
+})();
+
+/* Thank-you note after FormSubmit redirects back. */
+if (/[?&]sent=1/.test(location.search)) {
+  var m = document.getElementById("form-msg");
+  m.style.display = "block";
+  m.textContent = "You're in! We got your event and will confirm it before it goes on the list.";
+}
+</script>
+</body>
+</html>
