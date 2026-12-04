@@ -161,37 +161,33 @@ body{{font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Roboto,Helvet
 a{{color:inherit}}
 .sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .wrap{{width:100%;max-width:720px;margin:0 auto;padding:0 18px}}
-.kente{{height:10px;background:repeating-linear-gradient(90deg,var(--pink) 0 36px,var(--yellow) 36px 72px,var(--teal) 72px 108px,var(--orange) 108px 144px,var(--violet) 144px 180px)}}
+.kente{{height:4px;background:repeating-linear-gradient(90deg,var(--pink) 0 36px,var(--yellow) 36px 72px,var(--teal) 72px 108px,var(--orange) 108px 144px,var(--violet) 144px 180px)}}
 .preview-bar{{background:var(--yellow);color:#2b1700;text-align:center;font-weight:800;font-size:13px;letter-spacing:.04em;padding:8px 12px;text-transform:uppercase}}
 /* top nav */
-.top{{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}}
+.top{{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0}}
 .logo{{min-height:44px;font-weight:900;font-size:19px;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:9px}}
 .logo i{{width:30px;height:30px;border-radius:50%;background:conic-gradient(var(--pink),var(--yellow),var(--teal),var(--violet),var(--pink));display:inline-block}}
-.pill{{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;border:2px solid var(--cream);font-weight:800;font-size:14px;text-decoration:none}}
+.pill{{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:12px;border:1px solid rgba(255,247,232,.5);font-weight:800;font-size:14px;text-decoration:none}}
 /* hero */
 .hero{{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 8%,rgba(255,61,129,.55),transparent 42%),radial-gradient(circle at 5% 70%,rgba(0,209,178,.38),transparent 45%),linear-gradient(160deg,var(--ink2),var(--ink) 70%)}}
-.hero .s1,.hero .s2,.hero .s3{{position:absolute;pointer-events:none}}
-.hero .s1{{width:110px;height:110px;border-radius:50%;background:var(--yellow);right:-34px;top:70px;opacity:.95}}
-.hero .s2{{width:110px;height:110px;background:var(--orange);left:-40px;bottom:-56px;transform:rotate(18deg);border-radius:26px}}
-.hero .s3{{width:0;height:0;border-left:34px solid transparent;border-right:34px solid transparent;border-bottom:58px solid var(--teal);right:30px;bottom:26px;transform:rotate(14deg);opacity:.9}}
-.hero-in{{position:relative;padding:6px 18px 30px}}
+.hero-in{{position:relative;padding:2px 18px 22px}}
 @media (max-width:699px){{.cta-row .btn-line{{display:none}}.sec-sub{{display:none}}.sec-title{{font-size:24px}}}}
-.eyebrow{{display:inline-block;background:var(--pink);color:#fff;font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin:8px 0 12px}}
-h1{{font-size:clamp(46px,15vw,92px);line-height:.9;font-weight:900;letter-spacing:-.045em;text-transform:uppercase;max-width:9.5em}}
+.eyebrow{{display:inline-block;background:rgba(255,61,129,.18);color:#ffb3cf;border:1px solid rgba(255,61,129,.5);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px;margin:4px 0 10px}}
+h1{{font-size:clamp(40px,12vw,84px);line-height:.92;font-weight:900;letter-spacing:-.045em;text-transform:uppercase;max-width:9.5em}}
 h1 em{{font-style:normal;background:linear-gradient(90deg,var(--yellow),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}}
-.tag-line{{font-size:18px;max-width:23em;margin:12px 0 16px;font-weight:600;color:#ffe9c9}}
+.tag-line{{font-size:17px;max-width:23em;margin:10px 0 14px;font-weight:600;color:#ffe9c9}}
 .cta-row{{display:flex;flex-direction:column;gap:10px;max-width:420px}}
 .btn{{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border-radius:99px;font-weight:900;font-size:18px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;text-align:center}}
-.btn-hot{{background:var(--yellow);color:#2b1700;box-shadow:0 5px 0 #b98400}}
+.btn-hot{{background:var(--yellow);color:#2b1700;box-shadow:0 3px 0 #b98400}}
 .btn-line{{border:3px solid var(--cream);color:var(--cream)}}
 .btn:active{{transform:translateY(2px)}}
 .btn:focus-visible,.pill:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{{outline:4px solid var(--teal);outline-offset:3px}}
-.count{{margin-top:16px;max-width:20em;font-weight:700;color:#d8c8f5;font-size:15px}}
+.count{{margin-top:10px;max-width:22em;font-weight:700;color:#d8c8f5;font-size:14px}}
 /* filter chips */
-.chips-bar{{position:sticky;top:0;z-index:15;background:rgba(22,6,43,.96);backdrop-filter:blur(8px);margin:0 -18px;padding:10px 18px;border-bottom:2px solid rgba(255,247,232,.12)}}
-.chips{{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}}
+.chips-bar{{position:sticky;top:0;z-index:15;background:rgba(22,6,43,.96);backdrop-filter:blur(8px);margin:0 -18px;padding:8px 18px;border-bottom:1px solid rgba(255,247,232,.12)}}
+.chips{{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}}
 .chips::-webkit-scrollbar{{display:none}}
-.chip{{flex:0 0 auto;min-height:46px;padding:0 18px;border-radius:99px;border:2px solid var(--cream);background:transparent;color:var(--cream);font:inherit;font-weight:900;font-size:16px;cursor:pointer;white-space:nowrap}}
+.chip{{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,247,232,.45);background:transparent;color:var(--cream);font:inherit;font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap}}
 .chip[hidden]{{display:none}}
 .chip.on{{background:var(--yellow);border-color:var(--yellow);color:#2b1700}}
 .chip:focus-visible{{outline:4px solid var(--teal);outline-offset:2px}}
@@ -200,12 +196,12 @@ h1 em{{font-style:normal;background:linear-gradient(90deg,var(--yellow),var(--pi
 .sec-head .share{{flex:0 0 auto;margin-bottom:18px}}
 /* events */
 main{{padding:0 0 10px}}
-.sec-title{{font-size:28px;font-weight:900;letter-spacing:-.03em;text-transform:uppercase;margin:16px 0 2px}}
+.sec-title{{font-size:28px;font-weight:900;letter-spacing:-.03em;text-transform:uppercase;margin:14px 0 2px}}
 .sec-sub{{color:#d8c8f5;margin-bottom:8px;font-size:15px}}
-.day{{margin:18px 0}}
-.day-h{{font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}}
-.day-h span{{display:inline-block;background:var(--cream);color:var(--ink);padding:7px 14px;border-radius:10px;font-weight:900;transform:rotate(-1.5deg)}}
-.card{{display:flex;gap:14px;background:var(--cream);color:#1d0b33;border-radius:var(--r);padding:16px;margin-bottom:16px;border-left:10px solid var(--pink);box-shadow:0 8px 0 rgba(0,0,0,.25)}}
+.day{{margin:16px 0}}
+.day-h{{font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}}
+.day-h span{{display:inline-block;color:var(--yellow);padding:2px 0;font-weight:900}}
+.card{{display:flex;gap:14px;background:var(--cream);color:#1d0b33;border-radius:16px;padding:16px;margin-bottom:14px;border-left:5px solid var(--pink);box-shadow:0 2px 10px rgba(0,0,0,.22)}}
 .c-teal{{border-color:var(--teal)}}.c-yellow{{border-color:var(--yellow)}}.c-orange{{border-color:var(--orange)}}.c-pink{{border-color:var(--pink)}}
 .date{{flex:0 0 62px;text-align:center;background:var(--ink);color:var(--cream);border-radius:16px;padding:8px 0;align-self:flex-start;line-height:1}}
 .date span{{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--yellow)}}
@@ -226,7 +222,7 @@ h3{{font-size:21px;line-height:1.12;font-weight:900;letter-spacing:-.02em;margin
 .c-featured{{border-color:var(--yellow);background:#fff3c4;border-style:solid}}
 .t-featured{{background:#2b1700}}
 .mini{{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;align-items:flex-start}}
-.share,.cal summary{{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border-radius:99px;border:2px solid #1d0b33;background:transparent;color:#1d0b33;font:inherit;font-weight:800;font-size:15px;cursor:pointer;list-style:none}}
+.share,.cal summary{{min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 16px;border-radius:12px;border:1.5px solid #1d0b33;background:transparent;color:#1d0b33;font:inherit;font-weight:800;font-size:15px;cursor:pointer;list-style:none}}
 .cal summary::-webkit-details-marker{{display:none}}
 .cal{{flex:1 1 0;min-width:0}}
 .cal[open]{{flex-basis:100%}}
@@ -267,16 +263,15 @@ footer .logo{{margin-bottom:10px}}
 footer p{{color:#bda8e3;font-size:15px;margin-bottom:10px}}
 footer a.pill{{margin:6px 8px 6px 0}}
 /* sticky mobile bar */
-.dock{{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(22,6,43,.92);backdrop-filter:blur(8px);z-index:20;border-top:3px solid var(--pink)}}
-.dock .btn{{width:100%;min-height:54px;font-size:17px}}
+.dock{{position:fixed;left:0;right:0;bottom:0;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:rgba(22,6,43,.94);backdrop-filter:blur(8px);z-index:20;border-top:1px solid rgba(255,247,232,.14)}}
+.dock .btn{{width:100%;min-height:44px;font-size:16px}}
+.btn-dock{{background:transparent;color:var(--cream);border:2px solid var(--pink)}}
 @media (min-width:700px){{
   body{{font-size:18px}}
   footer{{padding-bottom:30px}}
   .dock{{display:none}}
   .cta-row{{flex-direction:row;max-width:none}}
-  .hero-in{{padding:14px 18px 84px}}
-  .hero .s3{{bottom:60px;right:20%}}
-  .hero .s1{{width:220px;height:220px;right:3%;top:120px}}
+  .hero-in{{padding:14px 18px 48px}}
   .btn-details{{width:auto;display:inline-flex}}
   .card{{padding:20px;gap:20px}}
   .date{{flex-basis:78px}}.date b{{font-size:38px}}
@@ -289,7 +284,6 @@ footer a.pill{{margin:6px 8px 6px 0}}
 <div class="kente" aria-hidden="true"></div>
 
 <header class="hero">
-  <i class="s1" aria-hidden="true"></i><i class="s2" aria-hidden="true"></i><i class="s3" aria-hidden="true"></i>
   <div class="wrap hero-in">
     <div class="top">
       <a class="logo" href="#top" id="top"><i aria-hidden="true"></i><span data-brand>{e(BRAND_NAME)}</span></a>
@@ -305,7 +299,6 @@ footer a.pill{{margin:6px 8px 6px 0}}
     <p class="count">Checked by hand. Updated {UPDATED}. New list every Thursday.</p>
   </div>
 </header>
-<div class="kente" aria-hidden="true"></div>
 
 <main class="wrap" id="events">
   <div class="chips-bar" id="chips-bar" role="group" aria-label="Filter events" hidden><div class="chips">{CHIPS}</div></div>
@@ -368,7 +361,6 @@ footer a.pill{{margin:6px 8px 6px 0}}
   </section>
 </main>
 
-<div class="kente" aria-hidden="true"></div>
 <footer>
   <div class="wrap">
     <a class="logo" href="#top"><i aria-hidden="true"></i><span data-brand>{e(BRAND_NAME)}</span></a>
@@ -379,7 +371,7 @@ footer a.pill{{margin:6px 8px 6px 0}}
   </div>
 </footer>
 
-<div class="dock"><a class="btn btn-hot" href="#list">List your event free</a></div>
+<div class="dock"><a class="btn btn-dock" href="#list">List your event free</a></div>
 
 <script>
 /* ===== CHANGE THE BRAND NAME HERE (one place) ===== */
